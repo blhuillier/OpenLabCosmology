@@ -39,8 +39,9 @@
 
 .reveal .questions-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 385px;
-  gap: 43px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 38px;
 }
 
 .reveal .question-list {
@@ -53,11 +54,11 @@
 .reveal .question-list > h3,
 .reveal .question-list > p {
   border-top: 1px solid #35465b;
-  padding: 16px 0;
+  padding: 12px 0;
 }
 
 .reveal .question-list > h3 {
-  padding-right: 20px;
+  padding-right: 12px;
   line-height: 1.38;
 }
 
@@ -104,15 +105,19 @@
   text-align: left;
 }
 
+.reveal .research-diagram img {
+  max-width: none;
+}
+
 .reveal .method .research-figure img {
-  height: 218px;
+  height: 258px;
   object-fit: contain;
   object-position: left center;
 }
 
 .reveal .method .research-figure figure {
   display: grid;
-  grid-template-rows: 218px auto;
+  grid-template-rows: 258px auto;
 }
 
 .reveal .method .pantheon img {

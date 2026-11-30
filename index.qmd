@@ -39,15 +39,15 @@ What drives accelerated expansion? What could dark energy be? Does general relat
 Is space flat or curved on the largest scales?
 :::
 
-::: {.research-figure .cosmic-web}
-![The cosmic web in Horizon Run 4](images/horizon-run-4.jpg){fig-alt="A purple map of the simulated cosmic web, with two insets zooming in on a galaxy cluster."}
+::: {.research-figure .research-diagram}
+![How our research questions connect](images/research-questions.webp){fig-alt="A hand-drawn diagram connecting cosmic acceleration, initial conditions, curvature, and dark matter with possible explanations such as dark energy, modified gravity, and inflation."}
 :::
 :::
 
 ::: {.notes}
 Λ is the cosmological constant, the simplest description of dark energy. CDM stands for cold dark matter. To make geometry concrete, ask whether the rules for measuring distance on a flat sheet would still work across the largest distances in space. The metric is the mathematical description we use to define distances and time intervals.
 
-Figure from the [lab research site](https://www.benjissi.com/research/), [Kim et al. (2015), Horizon Run 4](https://arxiv.org/abs/1508.05107). Point out the filaments and the two successive zooms into a cluster.
+Diagram from the [lab research site](https://www.benjissi.com/research/). In the diagram, DE means dark energy and MG means modified gravity.
 :::
 
 ## How we test the model {.methods}
@@ -58,8 +58,8 @@ Figure from the [lab research site](https://www.benjissi.com/research/), [Kim et
 
 Change the starting conditions or the physics and see how matter clumps over time.
 
-::: {.research-figure .cluster-simulation}
-![A zoom into a simulated galaxy cluster](images/cluster-simulation.webp){fig-alt="Two colored views from a hydrodynamic simulation zooming in on a galaxy cluster."}
+::: {.research-figure}
+![The cosmic web in Horizon Run 4](images/horizon-run-4.jpg){fig-alt="A purple map of the simulated cosmic web, with two insets zooming in on a galaxy cluster."}
 :::
 :::
 
@@ -81,5 +81,5 @@ Use supernovae to reconstruct expansion and galaxy surveys to measure clustering
 ::: {.notes}
 For a concrete example, describe how two models might both match distances measured with supernovae. Then ask whether both also match the patterns of galaxies mapped by a survey. Compare the same quantities in the predictions and observations, taking measurement uncertainties into account.
 
-Figures from the [lab research site](https://www.benjissi.com/research/). The cluster zoom is from [L'Huillier, Combes & Semelin (2012)](https://ui.adsabs.harvard.edu/abs/2012A%26A...544A..68L/abstract). The chart shows the top row of the Pantheon figure from [L'Huillier et al. (2019)](https://arxiv.org/abs/1812.03623). The left panel shows supernova distance residuals and their uncertainties. The right panel shows reconstructed expansion rates. Redshift increases to the right in both.
+Figures from the [lab research site](https://www.benjissi.com/research/). The simulation is [Horizon Run 4, Kim et al. (2015)](https://arxiv.org/abs/1508.05107). Point out the filaments and the two successive zooms into a cluster. The chart shows the top row of the Pantheon figure from [L'Huillier et al. (2019)](https://arxiv.org/abs/1812.03623). The left panel shows supernova distance residuals and their uncertainties. The right panel shows reconstructed expansion rates. Redshift increases to the right in both.
 :::
