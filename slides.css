@@ -142,9 +142,11 @@
 
 .reveal .footer > p {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: baseline;
-  column-gap: 1.25em;
+  gap: 0.15em 1.25em;
+  padding: 0 42px;
 }
 
 .reveal .footer .lab-name {
