@@ -72,11 +72,11 @@ Figures from the [lab research site](https://www.benjissi.com/research/). The si
 ::: {.student-projects}
 ### Cléa Millard
 
-Uses supernovae and galaxy surveys to test whether space is flat.
+Tests cosmic flatness with supernovae and galaxy surveys, and isotropy with gravitational waves.
 
 ### Hyeon Kim
 
-Studies what galaxy clusters can tell us about the matter in the universe.
+Studies matter in galaxy clusters and uses N-body simulations to predict how structure grows in alternatives to ΛCDM.
 
 ### Si Hyeong Noh
 
@@ -87,5 +87,5 @@ Tests whether gravity on cosmic scales follows Einstein’s predictions.
 ::: {.notes}
 Group photo from the Chosun University colloquium deck. These are three examples from the [Physical Cosmology Lab](https://www.benjissi.com/the-group/).
 
-Cléa combines supernova distances with measurements from the DESI galaxy survey. Hyeon studies the fraction of ordinary matter in hot gas inside galaxy clusters and how well clusters trace the matter distribution. Si Hyeong works on modified gravity and compares model predictions with observations.
+Cléa combines supernova distances with measurements from the DESI galaxy survey to test spatial flatness. She also uses gravitational waves to test isotropy, whether the universe looks the same in every direction. Hyeon studies the fraction of ordinary matter in hot gas inside galaxy clusters and how well clusters trace the matter distribution. He also runs N-body simulations to predict how cosmic structure grows in models beyond ΛCDM. Si Hyeong works on modified gravity and compares model predictions with observations.
 :::
