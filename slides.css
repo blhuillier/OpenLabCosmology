@@ -34,18 +34,26 @@
 
 .reveal .questions > p {
   color: #c1cede;
-  margin-bottom: 31px;
+  margin-bottom: 22px;
+}
+
+.reveal .questions-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 385px;
+  gap: 43px;
 }
 
 .reveal .question-list {
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-columns: 174px minmax(0, 1fr);
+  align-content: start;
+  font-size: 0.91em;
 }
 
 .reveal .question-list > h3,
 .reveal .question-list > p {
   border-top: 1px solid #35465b;
-  padding: 17px 0 16px;
+  padding: 16px 0;
 }
 
 .reveal .question-list > h3 {
@@ -56,29 +64,90 @@
 .reveal .method-columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 52px;
-  margin-top: 42px;
+  gap: 45px;
+  margin-top: 32px;
 }
 
 .reveal .method {
   border-top: 2px solid #78bab8;
-  padding-top: 20px;
+  padding-top: 15px;
 }
 
-.reveal .method > p:first-child,
-.reveal .example > p:first-child {
+.reveal .method > p:first-child {
   color: #9de2dc;
   line-height: 1.2;
-  font-size: 1.28em;
-  margin-bottom: 12px;
+  font-size: 1.16em;
+  margin-bottom: 8px;
+}
+
+.reveal .method > p:nth-child(2) {
+  font-size: 0.87em;
+  margin-bottom: 13px;
+}
+
+.reveal .research-figure figure {
+  margin: 0;
+}
+
+.reveal .research-figure img {
+  display: block;
+  width: 100%;
+  max-height: none;
+  margin: 0;
+}
+
+.reveal .research-figure figcaption {
+  color: #c1cede;
+  font-size: 0.65em;
+  line-height: 1.25;
+  margin-top: 8px;
+  text-align: left;
+}
+
+.reveal .method .research-figure img {
+  height: 218px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.reveal .method .research-figure figure {
+  display: grid;
+  grid-template-rows: 218px auto;
+}
+
+.reveal .method .pantheon img {
+  height: auto;
+  aspect-ratio: 1100 / 394;
+  align-self: center;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .reveal .example {
   border-top: 1px solid #35465b;
-  margin-top: 49px;
-  padding-top: 23px;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 0.91em;
 }
 
-.reveal .example p {
-  max-width: 980px;
+.reveal .example strong {
+  color: #9de2dc;
+}
+
+.reveal .footer {
+  color: #c1cede;
+  font-size: clamp(12px, 1.45vw, 19px);
+  bottom: 17px;
+}
+
+.reveal .footer > p {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  column-gap: 1.25em;
+}
+
+.reveal .footer .lab-name {
+  color: #9de2dc;
+  font-weight: 700;
 }

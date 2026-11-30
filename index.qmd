@@ -4,12 +4,13 @@ format:
   revealjs:
     theme: default
     html-math-method: plain
-
     css: slides.css
+    footer: "[Physical Cosmology Lab]{.lab-name} [Prof. Benjamin L'Huillier]{.presenter-name}"
     width: 1280
     height: 720
     margin: 0.06
     center: false
+    auto-stretch: false
     controls: false
     progress: false
     embed-resources: true
@@ -19,26 +20,34 @@ format:
 
 We test the standard model of cosmology, known as **ΛCDM**.
 
+::: {.questions-layout}
 ::: {.question-list}
 ### Early universe
 
-What were the starting conditions for the universe we see today?
+What were the initial conditions of the universe?
 
 ### Dark matter
 
-What is dark matter, and how does it shape galaxies and their clustering?
+What is dark matter, and how does it shape galaxies?
 
 ### Acceleration
 
-What drives the accelerating expansion? Is it dark energy? If so, what is it? Could gravity differ from general relativity on cosmic scales?
+What drives accelerated expansion? What could dark energy be? Does general relativity hold on cosmic scales?
 
 ### Cosmic geometry
 
-On the largest scales, is space flat or curved?
+Is space flat or curved on the largest scales?
+:::
+
+::: {.research-figure .cosmic-web}
+![The cosmic web in Horizon Run 4](images/horizon-run-4.jpg){fig-alt="A purple map of the simulated cosmic web, with two insets zooming in on a galaxy cluster."}
+:::
 :::
 
 ::: {.notes}
 Λ is the cosmological constant, the simplest description of dark energy. CDM stands for cold dark matter. To make geometry concrete, ask whether the rules for measuring distance on a flat sheet would still work across the largest distances in space. The metric is the mathematical description we use to define distances and time intervals.
+
+Figure from the [lab research site](https://www.benjissi.com/research/), [Kim et al. (2015), Horizon Run 4](https://arxiv.org/abs/1508.05107). Point out the filaments and the two successive zooms into a cluster.
 :::
 
 ## How we test the model {.methods}
@@ -47,22 +56,30 @@ On the largest scales, is space flat or curved?
 ::: {.method}
 **Simulate possible universes**
 
-Change the starting conditions or the physics in a computer model. Predict how the universe would expand and how matter would cluster.
+Change the starting conditions or the physics and see how matter clumps over time.
+
+::: {.research-figure .cluster-simulation}
+![A zoom into a simulated galaxy cluster](images/cluster-simulation.webp){fig-alt="Two colored views from a hydrodynamic simulation zooming in on a galaxy cluster."}
+:::
 :::
 
 ::: {.method}
 **Analyze observations**
 
-Use telescope data to measure how the universe has expanded and how galaxies cluster. Estimate how uncertain those measurements are.
+Use supernovae to reconstruct expansion and galaxy surveys to measure clustering.
+
+::: {.research-figure .pantheon}
+![Pantheon supernova data and reconstructed expansion](images/pantheon-reconstruction.webp){fig-alt="The upper panels show Pantheon supernova measurements with error bars alongside reconstructed expansion histories."}
+:::
 :::
 :::
 
 ::: {.example}
-**Compare predictions with data**
-
-Two models can predict nearly the same expansion history yet differ in how quickly matter clumps together. Galaxy clustering gives us a second way to test them.
+**Compare with data.** Can one model explain both cosmic expansion and galaxy clustering?
 :::
 
 ::: {.notes}
 For a concrete example, describe how two models might both match distances measured with supernovae. Then ask whether both also match the patterns of galaxies mapped by a survey. Compare the same quantities in the predictions and observations, taking measurement uncertainties into account.
+
+Figures from the [lab research site](https://www.benjissi.com/research/). The cluster zoom is from [L'Huillier, Combes & Semelin (2012)](https://ui.adsabs.harvard.edu/abs/2012A%26A...544A..68L/abstract). The chart shows the top row of the Pantheon figure from [L'Huillier et al. (2019)](https://arxiv.org/abs/1812.03623). The left panel shows supernova distance residuals and their uncertainties. The right panel shows reconstructed expansion rates. Redshift increases to the right in both.
 :::
