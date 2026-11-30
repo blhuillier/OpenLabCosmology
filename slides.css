@@ -1,0 +1,84 @@
+:root {
+  --r-background-color: #101827;
+  --r-main-color: #edf3fc;
+  --r-heading-color: #f8faff;
+  --r-main-font: "Avenir Next", "Segoe UI", sans-serif;
+  --r-heading-font: var(--r-main-font);
+  --r-main-font-size: 29px;
+  --r-heading-letter-spacing: -0.04em;
+  --r-heading-text-transform: none;
+}
+.reveal .slides > .slide {
+  box-sizing: border-box;
+  padding: 37px 46px 25px;
+}
+
+.reveal h2 {
+  font-size: 2.32em;
+  line-height: 1.06;
+  margin: 0 0 24px;
+}
+
+.reveal h3 {
+  color: #9de2dc;
+  font-size: 1em;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.reveal p {
+  line-height: 1.38;
+  margin: 0;
+}
+
+.reveal .questions > p {
+  color: #c1cede;
+  margin-bottom: 31px;
+}
+
+.reveal .question-list {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+}
+
+.reveal .question-list > h3,
+.reveal .question-list > p {
+  border-top: 1px solid #35465b;
+  padding: 17px 0 16px;
+}
+
+.reveal .question-list > h3 {
+  padding-right: 20px;
+  line-height: 1.38;
+}
+
+.reveal .method-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 52px;
+  margin-top: 42px;
+}
+
+.reveal .method {
+  border-top: 2px solid #78bab8;
+  padding-top: 20px;
+}
+
+.reveal .method > p:first-child,
+.reveal .example > p:first-child {
+  color: #9de2dc;
+  line-height: 1.2;
+  font-size: 1.28em;
+  margin-bottom: 12px;
+}
+
+.reveal .example {
+  border-top: 1px solid #35465b;
+  margin-top: 49px;
+  padding-top: 23px;
+}
+
+.reveal .example p {
+  max-width: 980px;
+}

@@ -1,0 +1,4 @@
+.venv/
+.quarto/
+*_files/
+.DS_Store

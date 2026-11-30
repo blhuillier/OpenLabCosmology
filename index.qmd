@@ -1,0 +1,68 @@
+---
+pagetitle: "Testing the standard model of cosmology"
+format:
+  revealjs:
+    theme: default
+    html-math-method: plain
+
+    css: slides.css
+    width: 1280
+    height: 720
+    margin: 0.06
+    center: false
+    controls: false
+    progress: false
+    embed-resources: true
+---
+
+## Questions about the universe {.questions}
+
+We test the standard model of cosmology, known as **ΛCDM**.
+
+::: {.question-list}
+### Early universe
+
+What were the starting conditions for the universe we see today?
+
+### Dark matter
+
+What is dark matter, and how does it shape galaxies and their clustering?
+
+### Acceleration
+
+What drives the accelerating expansion? Is it dark energy? If so, what is it? Could gravity differ from general relativity on cosmic scales?
+
+### Cosmic geometry
+
+On the largest scales, is space flat or curved?
+:::
+
+::: {.notes}
+Λ is the cosmological constant, the simplest description of dark energy. CDM stands for cold dark matter. To make geometry concrete, ask whether the rules for measuring distance on a flat sheet would still work across the largest distances in space. The metric is the mathematical description we use to define distances and time intervals.
+:::
+
+## How we test the model {.methods}
+
+::: {.method-columns}
+::: {.method}
+**Simulate possible universes**
+
+Change the starting conditions or the physics in a computer model. Predict how the universe would expand and how matter would cluster.
+:::
+
+::: {.method}
+**Analyze observations**
+
+Use telescope data to measure how the universe has expanded and how galaxies cluster. Estimate how uncertain those measurements are.
+:::
+:::
+
+::: {.example}
+**Compare predictions with data**
+
+Two models can predict nearly the same expansion history yet differ in how quickly matter clumps together. Galaxy clustering gives us a second way to test them.
+:::
+
+::: {.notes}
+For a concrete example, describe how two models might both match distances measured with supernovae. Then ask whether both also match the patterns of galaxies mapped by a survey. Compare the same quantities in the predictions and observations, taking measurement uncertainties into account.
+:::
