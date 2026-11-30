@@ -18,30 +18,10 @@ format:
 
 ## Questions about the universe {.questions}
 
-We test the standard model of cosmology, known as **ΛCDM**.
+Which assumptions of the standard cosmological model (**ΛCDM**) hold up against observations?
 
-::: {.questions-layout}
-::: {.question-list}
-### Early universe
-
-What were the initial conditions of the universe?
-
-### Dark matter
-
-What is dark matter, and how does it shape galaxies?
-
-### Acceleration
-
-What drives accelerated expansion? What could dark energy be? Does general relativity hold on cosmic scales?
-
-### Cosmic geometry
-
-Is space flat or curved on the largest scales?
-:::
-
-::: {.research-figure .research-diagram}
-![How our research questions connect](images/research-questions.webp){fig-alt="A hand-drawn diagram connecting cosmic acceleration, initial conditions, curvature, and dark matter with possible explanations such as dark energy, modified gravity, and inflation."}
-:::
+::: {.research-diagram}
+![](images/research-questions.webp){fig-alt="A hand-drawn diagram connecting cosmic acceleration, initial conditions, curvature, and dark matter with possible explanations such as dark energy, modified gravity, and inflation."}
 :::
 
 ::: {.notes}
@@ -82,4 +62,30 @@ Use supernovae to reconstruct expansion and galaxy surveys to measure clustering
 For a concrete example, describe how two models might both match distances measured with supernovae. Then ask whether both also match the patterns of galaxies mapped by a survey. Compare the same quantities in the predictions and observations, taking measurement uncertainties into account.
 
 Figures from the [lab research site](https://www.benjissi.com/research/). The simulation is [Horizon Run 4, Kim et al. (2015)](https://arxiv.org/abs/1508.05107). Point out the filaments and the two successive zooms into a cluster. The chart shows the top row of the Pantheon figure from [L'Huillier et al. (2019)](https://arxiv.org/abs/1812.03623). The left panel shows supernova distance residuals and their uncertainties. The right panel shows reconstructed expansion rates. Redshift increases to the right in both.
+:::
+
+## What our students work on {.students}
+
+::: {.student-layout}
+![](images/lab-group.jpg){fig-alt="Group photo of members and visitors of the Physical Cosmology Lab."}
+
+::: {.student-projects}
+### Cléa Millard
+
+Uses supernovae and galaxy surveys to test whether space is flat.
+
+### Hyeon Kim
+
+Studies what galaxy clusters can tell us about the matter in the universe.
+
+### Si Hyeong Noh
+
+Tests whether gravity on cosmic scales follows Einstein’s predictions.
+:::
+:::
+
+::: {.notes}
+Group photo from the Chosun University colloquium deck. These are three examples from the [Physical Cosmology Lab](https://www.benjissi.com/the-group/).
+
+Cléa combines supernova distances with measurements from the DESI galaxy survey. Hyeon studies the fraction of ordinary matter in hot gas inside galaxy clusters and how well clusters trace the matter distribution. Si Hyeong works on modified gravity and compares model predictions with observations.
 :::
